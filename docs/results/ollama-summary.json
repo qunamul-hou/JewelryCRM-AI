@@ -1,0 +1,70 @@
+{
+  "backend": "qwen3:4b",
+  "samples": 30,
+  "inquiries": 30,
+  "clients": 26,
+  "simulated_due_local_reminders": 20,
+  "revised_customer": {
+    "intent": "中",
+    "draft": "您好！您提到的“一对简约铂金对戒”我记下了。我会按您说的“两枚总预算可以到 9500 元”筛选。款式会优先考虑“简约”。您希望我先发几款参考，还是帮您查询试戴安排？",
+    "facts": {
+      "category": [
+        "一对简约铂金对戒"
+      ],
+      "budget": [
+        "两枚总预算可以到 9500 元"
+      ],
+      "style": [
+        "简约"
+      ],
+      "purpose": [
+        "订婚"
+      ],
+      "time": [
+        "周六下午"
+      ]
+    }
+  },
+  "all": {
+    "n": 30,
+    "done": 29,
+    "intent_matches": 28,
+    "strict_fields": {
+      "category": 10,
+      "budget": 24,
+      "style": 24,
+      "purpose": 21,
+      "time": 14
+    },
+    "median_s": 0.613,
+    "p95_s": 0.749
+  },
+  "dev": {
+    "n": 18,
+    "done": 17,
+    "intent_matches": 16,
+    "strict_fields": {
+      "category": 6,
+      "budget": 15,
+      "style": 13,
+      "purpose": 13,
+      "time": 7
+    },
+    "median_s": 0.649,
+    "p95_s": 0.84
+  },
+  "holdout": {
+    "n": 12,
+    "done": 12,
+    "intent_matches": 12,
+    "strict_fields": {
+      "category": 4,
+      "budget": 9,
+      "style": 11,
+      "purpose": 8,
+      "time": 7
+    },
+    "median_s": 0.577,
+    "p95_s": 0.749
+  }
+}
